@@ -1,0 +1,685 @@
+{
+  "nodes": [
+    {
+      "id": "app_build_gradle",
+      "label": "build.gradle.kts",
+      "file_type": "code",
+      "source_file": "app/build.gradle.kts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest",
+      "label": "ExampleInstrumentedTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/java/com/maxivankin/athletica/ExampleInstrumentedTest.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest_exampleinstrumentedtest",
+      "label": "ExampleInstrumentedTest",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/java/com/maxivankin/athletica/ExampleInstrumentedTest.kt",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext",
+      "label": ".useAppContext()",
+      "file_type": "code",
+      "source_file": "app/src/androidTest/java/com/maxivankin/athletica/ExampleInstrumentedTest.kt",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_mainactivity",
+      "label": "MainActivity.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity",
+      "label": "MainActivity",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "componentactivity",
+      "label": "ComponentActivity",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity_oncreate",
+      "label": ".onCreate()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L17",
+      "_origin": "ast"
+    },
+    {
+      "id": "bundle",
+      "label": "Bundle",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_mainactivity_greeting",
+      "label": "Greeting()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "modifier",
+      "label": "Modifier",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_mainactivity_greetingpreview",
+      "label": "GreetingPreview()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_ui_theme_color",
+      "label": "Color.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/ui/theme/Color.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme",
+      "label": "Theme.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/ui/theme/Theme.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme_athleticatheme",
+      "label": "AthleticaTheme()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/ui/theme/Theme.kt",
+      "source_location": "L36",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_java_com_maxivankin_athletica_ui_theme_type",
+      "label": "Type.kt",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/ui/theme/Type.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_test_java_com_maxivankin_athletica_exampleunittest",
+      "label": "ExampleUnitTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/maxivankin/athletica/ExampleUnitTest.kt",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_test_java_com_maxivankin_athletica_exampleunittest_exampleunittest",
+      "label": "ExampleUnitTest",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/maxivankin/athletica/ExampleUnitTest.kt",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_test_java_com_maxivankin_athletica_exampleunittest_exampleunittest_addition_iscorrect",
+      "label": ".addition_isCorrect()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/maxivankin/athletica/ExampleUnitTest.kt",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "build_gradle",
+      "label": "build.gradle.kts",
+      "file_type": "code",
+      "source_file": "build.gradle.kts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "gradlew",
+      "label": "gradlew",
+      "file_type": "code",
+      "source_file": "gradlew",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "gradlew__entry",
+      "label": "gradlew script",
+      "file_type": "code",
+      "source_file": "gradlew",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "gradlew_warn",
+      "label": "warn()",
+      "file_type": "code",
+      "source_file": "gradlew",
+      "source_location": "L94",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "gradlew_die",
+      "label": "die()",
+      "file_type": "code",
+      "source_file": "gradlew",
+      "source_location": "L98",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "settings_gradle",
+      "label": "settings.gradle.kts",
+      "file_type": "code",
+      "source_file": "settings.gradle.kts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "app_src_main_res_mipmap_hdpi_ic_launcher",
+      "label": "App Launcher Icon (hdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_hdpi_ic_launcher_round",
+      "label": "Athletica App Icon (Round, HDPI)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_mdpi_ic_launcher",
+      "label": "App Launcher Icon (mdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_mdpi_ic_launcher_round",
+      "label": "Athletica App Icon (Round, MDPI)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xhdpi_ic_launcher",
+      "label": "App Icon (xhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xhdpi_ic_launcher_round",
+      "label": "App Launcher Icon (Round, xhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xxhdpi_ic_launcher",
+      "label": "App Launcher Icon (xxhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xxhdpi_ic_launcher_round",
+      "label": "App Icon (Round, xxhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xxxhdpi_ic_launcher",
+      "label": "App Launcher Icon (xxxhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "app_src_main_res_mipmap_xxxhdpi_ic_launcher_round",
+      "label": "App Icon (Round, xxxhdpi)",
+      "file_type": "image",
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest",
+      "target": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest_exampleinstrumentedtest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/java/com/maxivankin/athletica/ExampleInstrumentedTest.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest_exampleinstrumentedtest",
+      "target": "app_src_androidtest_java_com_maxivankin_athletica_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/androidTest/java/com/maxivankin/athletica/ExampleInstrumentedTest.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity",
+      "target": "componentactivity",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity_oncreate",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity_oncreate",
+      "target": "bundle",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_greeting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_greeting",
+      "target": "modifier",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_greetingpreview",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity_oncreate",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_greeting",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_greetingpreview",
+      "target": "app_src_main_java_com_maxivankin_athletica_mainactivity_greeting",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme",
+      "target": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme_athleticatheme",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/maxivankin/athletica/ui/theme/Theme.kt",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_test_java_com_maxivankin_athletica_exampleunittest",
+      "target": "app_src_test_java_com_maxivankin_athletica_exampleunittest_exampleunittest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/maxivankin/athletica/ExampleUnitTest.kt",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_test_java_com_maxivankin_athletica_exampleunittest_exampleunittest",
+      "target": "app_src_test_java_com_maxivankin_athletica_exampleunittest_exampleunittest_addition_iscorrect",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/maxivankin/athletica/ExampleUnitTest.kt",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "gradlew",
+      "target": "gradlew__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "gradlew",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "gradlew",
+      "target": "gradlew_warn",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "gradlew",
+      "source_location": "L94",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "gradlew",
+      "target": "gradlew_die",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "gradlew",
+      "source_location": "L98",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "gradlew__entry",
+      "target": "gradlew_die",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "gradlew",
+      "source_location": "L129",
+      "weight": 1.0,
+      "context": "call",
+      "_origin": "ast"
+    },
+    {
+      "source": "gradlew__entry",
+      "target": "gradlew_warn",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "gradlew",
+      "source_location": "L152",
+      "weight": 1.0,
+      "context": "call",
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_mainactivity_oncreate",
+      "target": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme_athleticatheme",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_java_com_maxivankin_athletica_mainactivity_greetingpreview",
+      "target": "app_src_main_java_com_maxivankin_athletica_ui_theme_theme_athleticatheme",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/maxivankin/athletica/MainActivity.kt",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "app_src_main_res_mipmap_hdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_hdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_mdpi_ic_launcher",
+      "target": "app_src_main_res_mipmap_hdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_mdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_mdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "app_src_main_res_mipmap_mdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_hdpi_ic_launcher_round",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.95
+    },
+    {
+      "source": "app_src_main_res_mipmap_xhdpi_ic_launcher",
+      "target": "app_src_main_res_mipmap_hdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_xhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_xhdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_xhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_mdpi_ic_launcher_round",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxhdpi_ic_launcher",
+      "target": "app_src_main_res_mipmap_xhdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_xxhdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_xhdpi_ic_launcher_round",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.95
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxxhdpi_ic_launcher",
+      "target": "app_src_main_res_mipmap_xxhdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxxhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_xxxhdpi_ic_launcher",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.85
+    },
+    {
+      "source": "app_src_main_res_mipmap_xxxhdpi_ic_launcher_round",
+      "target": "app_src_main_res_mipmap_xxhdpi_ic_launcher_round",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\Max\\AndroidStudioProjects\\Athletica\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.webp",
+      "source_location": null,
+      "weight": 0.95
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 264775,
+  "output_tokens": 0
+}
